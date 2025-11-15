@@ -1,0 +1,5 @@
+﻿item_name,is_expense,quantity,sum_of_one
+Воздушные шарики,TRUE,2500,5
+Автоматы с мороженым,TRUE,15,15000
+Продажа шаурмы,FALSE,75,290
+Продажа кофе,FALSE,500,135
